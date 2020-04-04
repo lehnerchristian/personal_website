@@ -50,6 +50,22 @@ button:active {
   filter: brightness(85%);
 }
 
+.landing-section .social-media-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--primary-yellow-6);
+  border-radius: 50% !important;
+  padding: 10px;
+  width: 4rem;
+  height: 4rem;
+  margin-right: 2rem;
+}
+
+.landing-section .social-media-links svg {
+  fill: var(--primary-yellow-1);
+  width: 2rem;
+}
 
 @media screen and (max-width: 768px) {
   .landing-section h1 {
