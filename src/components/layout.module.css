@@ -1,3 +1,13 @@
+@font-face {
+  font-family: "Fira Sans Regular";
+  src: url("../assets/fonts/FiraSans/FiraSans-Regular.otf");
+}
+
+body {
+  color: hsla(0, 0%, 0%, 0.8);
+  font-family: "Fira Sans Regular", sans-serif;
+}
+
 .layout {
   margin: 0 auto;
   max-width: 960px;
