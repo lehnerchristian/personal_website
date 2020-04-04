@@ -1,0 +1,78 @@
+.landing-section {
+  background: 
+    url("./background.svg") 750px 500px no-repeat,
+    url("./background.svg") 1600px -100px no-repeat,
+    url("./background.svg") 100px 150px no-repeat,
+    url("./background.svg") 1000px 450px no-repeat,
+    url("./background.svg") 300px 700px no-repeat,
+    url("./background.svg") 1600px 800px no-repeat;
+  background-color: var(--primary-1);
+  display: flex;
+  align-items: center;
+  height: 100vh;
+  padding: 0.5rem;
+}
+
+.landing-section > div {
+  display: flex;
+  justify-content: space-around;
+}
+
+.landing-section h1 {
+  font-size: 5rem;
+  margin-bottom: 3rem;
+  color: white;
+}
+
+.landing-section h2 {
+  font-size:  2.5rem;
+}
+
+.landing-section > div {
+  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+
+  font-size: 2rem;
+
+  color: var(--neutral-6);
+}
+
+button {
+  background-color: var(--primary-yellow-6);
+  color: var(--primary-yellow-1);
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 5px;
+}
+
+button:active {
+  filter: brightness(85%);
+}
+
+
+@media screen and (max-width: 768px) {
+  .landing-section h1 {
+    font-size: 4rem;
+  }
+
+  .landing-section > div {
+    max-width: 90%;
+    font-size: 1.75rem;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .landing-section h1 {
+    font-size: 3rem;
+  }
+
+  .landing-section h2 {
+    font-size: 2rem;
+  }
+
+  .landing-section > div {
+    max-width: 90%;
+    font-size: 1.75rem;
+  }
+}
