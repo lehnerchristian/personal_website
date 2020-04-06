@@ -9,9 +9,9 @@ const Header = ({ siteTitle }) => (
   <header>
     <div>
       <h1>
-        <Link className="style.home" to="/" >
+        <Link className={style.home} to="/" >
           <Logo className={style.logo} />
-          <span className="name">{siteTitle}</span>
+          <span className={style.name}>{siteTitle}</span>
         </Link>
       </h1>
       <Link to="/blog/">Blog</Link>
