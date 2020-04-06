@@ -91,4 +91,13 @@ button:active {
     max-width: 90%;
     font-size: 1.75rem;
   }
+
+  .landing-section .social-media-links a {
+    width: 3rem;
+    height: 3rem;
+  }
+
+  .landing-section .social-media-links svg {
+    width: 2rem;
+  }
 }
