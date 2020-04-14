@@ -1,9 +1,9 @@
 .landing-section {
   background: 
-    url("./background.svg") 750px 500px no-repeat,
+    url("./background.svg") 750px 20px no-repeat,
     url("./background.svg") 1600px -100px no-repeat,
     url("./background.svg") 100px 150px no-repeat,
-    url("./background.svg") 1000px 450px no-repeat,
+    url("./background.svg") 1200px 400px no-repeat,
     url("./background.svg") 300px 700px no-repeat,
     url("./background.svg") 1600px 800px no-repeat;
   background-color: var(--primary-1);
