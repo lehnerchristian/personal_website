@@ -25,9 +25,11 @@ const Layout = ({ children }) => {
 
   return (
     <>
-      <Header siteTitle={data.site.siteMetadata.title} />
-      <div className={style.layout}>
-        <main>{children}</main>
+      <div className={style.siteWrapper}>
+        <Header siteTitle={data.site.siteMetadata.title} />
+        <div className={style.layout}>
+          <main>{children}</main>
+        </div>
         <footer>
           © {new Date().getFullYear()}, Christian Lehner
         </footer>
