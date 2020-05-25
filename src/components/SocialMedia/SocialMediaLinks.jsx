@@ -6,7 +6,7 @@ import SocialMediaLink from './SocialMediaLink';
 
 export default function SocialMediaLinks() {
   return <>
-    <SocialMediaLink url="https://www.linkedin.com/in/lehnerchristian">
+    <SocialMediaLink url="https://www.linkedin.com/in/christianlehner">
       <LinkedInLogo />
     </SocialMediaLink>
     <SocialMediaLink url="https://www.twitter.com/chri_lehner">
