@@ -23,6 +23,10 @@ a.home {
 }
 
 @media screen and (max-width: 576px) {
+  header {
+    padding: 0.5rem;
+  }
+
   header .name {
     display: none;
   }
