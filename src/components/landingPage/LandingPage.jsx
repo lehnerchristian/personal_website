@@ -9,7 +9,7 @@ export default function LandingPage() {
       <div>
         <h2>Software Engineer</h2>
         <h1>Christian Lehner</h1>
-        <p>Specialized in Websites and Web Apps</p>
+        <p>Specialized in creating Websites and Web Apps</p>
 
         <div className={style.socialMediaLinks}>
           <SocialMediaLinks />
