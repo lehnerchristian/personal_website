@@ -1,5 +1,9 @@
 header {
-  padding: 1rem;
+  padding: 0.5rem;
+}
+
+header .name {
+  display: none;
 }
 
 header > div {
@@ -22,12 +26,12 @@ a.home {
   text-decoration: none;
 }
 
-@media screen and (max-width: 576px) {
+@media screen and (min-width: 768px) {
   header {
-    padding: 0.5rem;
+    padding: 1rem;
   }
 
   header .name {
-    display: none;
+    display: inline;
   }
 }
