@@ -18,22 +18,19 @@
 }
 
 .landing-section h1 {
-  font-size: 5rem;
-  margin-bottom: 3rem;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
   color: white;
 }
 
 .landing-section h2 {
-  font-size:  2.5rem;
+  font-size: 1.5rem;
 }
 
 .landing-section > div {
-  max-width: 960px;
-  width: 100%;
+  max-width: 90%;
+  font-size: 1.75rem;
   margin: 0 auto;
-
-  font-size: 2rem;
-
   color: var(--neutral-6);
 }
 
@@ -56,45 +53,40 @@ button:active {
   background-color: var(--primary-yellow-6);
   border-radius: 50% !important;
   padding: 10px;
-  width: 4rem;
-  height: 4rem;
+  width: 2rem;
+  height: 2rem;
   margin-right: 2rem;
 }
 
 .landing-section .social-media-links svg {
   fill: var(--primary-yellow-1);
-  width: 2rem;
+  width: 1.5rem;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (min-width: 768px) {
   .landing-section h1 {
     font-size: 4rem;
   }
 
-  .landing-section > div {
-    max-width: 90%;
-    font-size: 1.75rem;
+  .landing-section h2 {
+    font-size:  2.5rem;
   }
 }
 
-@media screen and (max-width: 576px) {
+@media screen and (min-width: 1024px) {
   .landing-section h1 {
-    font-size: 2.5rem;
-    margin-bottom: 1rem;
-  }
-
-  .landing-section h2 {
-    font-size: 1.5rem;
+    font-size: 5rem;
+    margin-bottom: 3rem;
   }
 
   .landing-section > div {
-    max-width: 90%;
-    font-size: 1.75rem;
+    max-width: 960px;
+    font-size: 2rem;
   }
 
   .landing-section .social-media-links a {
-    width: 2rem;
-    height: 2rem;
+    width: 4rem;
+    height: 4rem;
   }
 
   .landing-section .social-media-links svg {
