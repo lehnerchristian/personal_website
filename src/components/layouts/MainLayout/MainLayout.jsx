@@ -7,26 +7,14 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
-import { useStaticQuery, graphql } from 'gatsby';
 
-import Header from './header/Header';
-import style from './layout.module.css';
+import style from './mainLayout.module.css';
 
-const Layout = ({ children }) => {
-  const data = useStaticQuery(graphql`
-    query SiteTitleQuery {
-      site {
-        siteMetadata {
-          title
-        }
-      }
-    }
-  `);
+const MainLayout = ({ children }) => {
 
   return (
     <>
       <div className={style.siteWrapper}>
-        <Header siteTitle={data.site.siteMetadata.title} />
         <div className={style.layout}>
           <main>{children}</main>
         </div>
@@ -38,8 +26,8 @@ const Layout = ({ children }) => {
   );
 }
 
-Layout.propTypes = {
+MainLayout.propTypes = {
   children: PropTypes.node.isRequired,
 };
 
-export default Layout;
+export default MainLayout;

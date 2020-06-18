@@ -1,3 +1,8 @@
+@font-face {
+  font-family: "Fira Sans Regular";
+  src: url("../assets/fonts/FiraSans/FiraSans-Regular.otf");
+}
+
 :root {
 
   /* COLORS */
@@ -16,10 +21,11 @@
   --neutral-6: hsl(209, 23%, 60%);
 }
 
-
 body {
   margin: 0;
   padding: 0;
+  color: hsla(0, 0%, 0%, 0.8);
+  font-family: "Fira Sans Regular", sans-serif;
 }
 
 a, a:visited, a:active {
