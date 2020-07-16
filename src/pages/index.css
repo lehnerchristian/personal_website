@@ -31,3 +31,9 @@ body {
 a, a:visited, a:active {
   color: var(--primary-2);
 }
+
+.landing-page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}

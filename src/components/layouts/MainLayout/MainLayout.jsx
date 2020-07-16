@@ -15,7 +15,7 @@ const MainLayout = ({ children }) => {
   return (
     <>
       <div className={style.siteWrapper}>
-        <div className={style.layout}>
+        <div className={style.mainLayout}>
           <main>{children}</main>
         </div>
         <footer>

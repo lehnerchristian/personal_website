@@ -12,13 +12,13 @@ import Header from '../components/header/Header';
 import './index.css';
 
 const IndexPage = ({data}) => (
-  <>
+  <div className="landing-page">
     <Header siteTitle={data.site.siteMetadata.title} />
     <LandingPageLayout>
       <SEO title="Home" />
       <LandingPage />
     </LandingPageLayout>
-  </>
+  </div>
 );
 
 export const pageQuery = graphql`

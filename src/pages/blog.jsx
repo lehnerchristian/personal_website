@@ -5,6 +5,8 @@ import {MainLayout} from "../components/layouts/MainLayout";
 import SEO from "../components/seo";
 import Header from '../components/header/Header';
 
+import style from './blog.module.css';
+
 export default function Blog ({ data }) {
   const { allMarkdownRemark } = data; // data.markdownRemark holds your post data
   // const { frontmatter, html } = allMarkdownRemark;
@@ -19,11 +21,17 @@ export default function Blog ({ data }) {
       <Header siteTitle={data.site.siteMetadata.title} />
       <MainLayout>
         <SEO title="Blog" />
-        {posts.map((post) => <div>
-          <h1>{post.frontmatter.title}</h1>
-          <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
-          <a href={post.frontmatter.slug}>Go to post...</a>
-        </div>)}
+        <main>
+          {posts.map((post, i) => <div className={style.post} key={`post_${i}`}>
+            <h1>
+              <a href={post.frontmatter.path}>
+                {post.frontmatter.title}
+              </a>
+              <div>{post.frontmatter.date}</div>
+              </h1>
+            <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
+          </div>)}
+        </main>
         <Link to="/">Go back to the homepage</Link>
       </MainLayout>
     </>
