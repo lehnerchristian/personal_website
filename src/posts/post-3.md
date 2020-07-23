@@ -2,7 +2,7 @@
 path: "/blog/my-third-post"
 date: "2020-06-06"
 title: "My third blog post"
-isPublished: false
+isPublished: true
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam pharetra laoreet felis non interdum. Morbi turpis leo, venenatis sodales accumsan ut, lacinia id risus. Integer eget libero elementum, imperdiet enim nec, dignissim risus. Nullam mattis risus ut odio porta dignissim. Fusce sit amet molestie odio. Morbi sed maximus neque. Aenean ut tincidunt urna.

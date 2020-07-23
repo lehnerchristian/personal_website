@@ -5,12 +5,16 @@
 
 :root {
 
+  /* SIZES */
+  --max-width: 800px;
+
   /* COLORS */
 
   /* Primary */
   --primary-1: hsl(205, 100%, 21%);
   --primary-2: hsl(205, 87%, 29%);
-  --primary-5: hsl(185, 62%, 45%);
+  --primary-5: hsl(205, 67%, 45%);
+  --primary-8: hsl(205, 79%, 92%);
 
   --primary-yellow-1: hsl(15, 86%, 30%);
   --primary-yellow-5: hsl(42, 87%, 55%);
@@ -19,17 +23,22 @@
   /* Supporting*/
   --neutral-1: hsl(209, 61%, 16%);
   --neutral-6: hsl(209, 23%, 60%);
+  --neutral-10: hsl(210, 36%, 96%);
 }
 
 body {
   margin: 0;
   padding: 0;
-  color: hsla(0, 0%, 0%, 0.8);
+  color: var(--neutral-1);
   font-family: "Fira Sans Regular", sans-serif;
 }
 
 a, a:visited, a:active {
   color: var(--primary-2);
+}
+
+h1 a, h1 a:visited, h1 a:active {
+  color: var(--neutral-1);
 }
 
 .landing-page {

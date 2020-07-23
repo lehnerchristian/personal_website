@@ -11,8 +11,6 @@ export default function Blog ({ data }) {
   const { allMarkdownRemark } = data; // data.markdownRemark holds your post data
   // const { frontmatter, html } = allMarkdownRemark;
 
-  console.log('HTML', allMarkdownRemark);
-
   const posts = allMarkdownRemark.edges.map((data) => data.node);
 
 
@@ -22,15 +20,21 @@ export default function Blog ({ data }) {
       <MainLayout>
         <SEO title="Blog" />
         <main>
-          {posts.map((post, i) => <div className={style.post} key={`post_${i}`}>
-            <h1>
-              <a href={post.frontmatter.path}>
-                {post.frontmatter.title}
+          {posts.map((post, i) => (
+            <div className={style.post} key={`post_${i}`}>
+              <h1>
+                <a className={style.postHeaderLink} href={post.frontmatter.path}>
+                  {post.frontmatter.title}
+                </a>
+                <div className={style.date}>{post.frontmatter.date}</div>
+                </h1>
+              <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
+              <a className={style.postHeaderLink} href={post.frontmatter.path}>
+                Read on...
               </a>
-              <div>{post.frontmatter.date}</div>
-              </h1>
-            <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
-          </div>)}
+              <hr/>
+            </div>
+          ))}
         </main>
         <Link to="/">Go back to the homepage</Link>
       </MainLayout>
@@ -40,11 +44,11 @@ export default function Blog ({ data }) {
 
 export const pageQuery = graphql`
   query BlogQuery {
-    allMarkdownRemark(limit: 10) {
+    allMarkdownRemark(limit: 10, filter: {frontmatter: {isPublished: {eq: true}}, excerpt: {}}) {
       edges {
         node {
           id
-          excerpt(format: HTML)
+          excerpt(format: HTML, pruneLength: 100, truncate: true)
           frontmatter {
             path
             title
