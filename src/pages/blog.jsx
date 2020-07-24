@@ -44,7 +44,11 @@ export default function Blog ({ data }) {
 
 export const pageQuery = graphql`
   query BlogQuery {
-    allMarkdownRemark(limit: 10, filter: {frontmatter: {isPublished: {eq: true}}, excerpt: {}}) {
+    allMarkdownRemark(
+      limit: 10,
+      filter: {frontmatter: {isPublished: {eq: true}}, excerpt: {}}
+      sort: { order: DESC, fields: frontmatter___date }
+    ) {
       edges {
         node {
           id
