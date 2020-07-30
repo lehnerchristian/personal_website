@@ -26,8 +26,13 @@ export default function Blog ({ data }) {
                 <a className={style.postHeaderLink} href={post.frontmatter.path}>
                   {post.frontmatter.title}
                 </a>
-                <div className={style.date}>{post.frontmatter.date}</div>
-                </h1>
+                <div className={style.postMetaData}>
+                  <time className={style.publishDate}>{post.frontmatter.date}</time>
+                  <ul className={style.tags}>
+                    {post.frontmatter.tags.map((tag) => <li className={style.tag}>{tag}</li>)}
+                  </ul>
+                </div>
+              </h1>
               <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
               <a className={style.postHeaderLink} href={post.frontmatter.path}>
                 Read on...
@@ -52,11 +57,12 @@ export const pageQuery = graphql`
       edges {
         node {
           id
-          excerpt(format: HTML, pruneLength: 100, truncate: true)
+          excerpt(format: HTML, pruneLength: 200, truncate: true)
           frontmatter {
             path
             title
             date
+            tags
           }
         }
       }

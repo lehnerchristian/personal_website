@@ -3,6 +3,9 @@ path: "/blog/my-second-post"
 date: "2020-06-05"
 title: "My second blog post"
 isPublished: true
+tags:
+  - React
+  - TypeScript
 ---
 
 Etiam euismod metus non urna ullamcorper tincidunt. Duis dolor ex, luctus id sapien eget, pulvinar aliquet mauris. Maecenas hendrerit mollis purus et auctor. Nunc euismod porttitor urna. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Morbi euismod nibh vitae elementum dignissim. Nulla sit amet eleifend mauris, ac tempus nisi. Nam ullamcorper dapibus justo eget facilisis. Sed non imperdiet libero, et laoreet enim. Morbi pulvinar, magna nec finibus dignissim, ligula purus scelerisque nisl, eget blandit diam justo vitae leo. Vestibulum diam sapien, dapibus in lacus ac, vestibulum consequat tellus. Sed nec ex eu nisl imperdiet convallis.

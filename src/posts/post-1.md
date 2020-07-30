@@ -3,6 +3,10 @@ path: "/blog/my-first-post"
 date: "2020-06-04"
 title: "My first blog post"
 isPublished: true
+tags:
+  - Node.js
+  - TypeScript
+  - Backend
 ---
 
 This is my very first blog post. I'm excited to share it with you!
