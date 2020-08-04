@@ -6,6 +6,7 @@ import SEO from "../components/seo";
 import Header from '../components/header/Header';
 
 import style from './blog.module.css';
+import { Post } from "../components/post/Post";
 
 export default function Blog ({ data }) {
   const { allMarkdownRemark } = data; // data.markdownRemark holds your post data
@@ -21,24 +22,17 @@ export default function Blog ({ data }) {
         <SEO title="Blog" />
         <main>
           {posts.map((post, i) => (
-            <div className={style.post} key={`post_${i}`}>
-              <h1>
+            <article className={style.postWrapper}>
+              <Post key={`post_${i}`} title={post.title} content={post.excerpt} date={post.frontmatter.date} tags={post.frontmatter.tags}>
                 <a className={style.postHeaderLink} href={post.frontmatter.path}>
                   {post.frontmatter.title}
                 </a>
-                <div className={style.postMetaData}>
-                  <time className={style.publishDate}>{post.frontmatter.date}</time>
-                  <ul className={style.tags}>
-                    {post.frontmatter.tags.map((tag) => <li className={style.tag}>{tag}</li>)}
-                  </ul>
-                </div>
-              </h1>
-              <article dangerouslySetInnerHTML={{__html: post.excerpt}}></article>
+              </Post>
               <a className={style.postHeaderLink} href={post.frontmatter.path}>
                 Read on...
               </a>
               <hr/>
-            </div>
+            </article>
           ))}
         </main>
         <Link to="/">Go back to the homepage</Link>
