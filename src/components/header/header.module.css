@@ -33,6 +33,15 @@ a.home {
   text-decoration: none;
 }
 
+.header-nav {
+  font-size: 1.5rem;
+}
+
+.header-link {
+  text-decoration: none;
+}
+
+
 @media screen and (min-width: 768px) {
   header {
     padding: 1rem;
