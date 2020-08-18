@@ -7,6 +7,7 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
+import Footer from '../../footer/Footer';
 
 import style from './landingPageLayout.module.css';
 
@@ -18,9 +19,7 @@ const LandingPageLayout = ({ children }) => {
         <div className={style.layout}>
           <main>{children}</main>
         </div>
-        <footer>
-          © {new Date().getFullYear()}, Christian Lehner
-        </footer>
+        <Footer />
       </div>
     </>
   );

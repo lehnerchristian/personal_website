@@ -15,7 +15,7 @@ const Header = ({ siteTitle }) => (
         </Link>
       </h1>
       <nav className={style.headerNav}>
-        <Link to="/blog/" className={style.headerLink}>Blog</Link>
+        {/* <Link to="/blog/" className={style.headerLink}>Blog</Link> */}
       </nav>
     </div>
   </header>
