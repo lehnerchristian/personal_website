@@ -1,0 +1,4 @@
+footer > div {
+  max-width: var(--max-width);
+  margin: auto;
+}
