@@ -7,7 +7,6 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
-import Footer from '../../footer/Footer';
 
 import style from './landingPageLayout.module.css';
 
@@ -17,9 +16,8 @@ const LandingPageLayout = ({ children }) => {
     <>
       <div className={style.siteWrapper}>
         <div className={style.layout}>
-          <main>{children}</main>
+          <main className={style.mainLandingPage}>{children}</main>
         </div>
-        <Footer />
       </div>
     </>
   );

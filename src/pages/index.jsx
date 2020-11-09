@@ -3,10 +3,12 @@ import { graphql } from "gatsby";
 
 
 import {LandingPageLayout} from '../components/layouts/LandingPageLayout';
+import { MainLayout } from '../components/layouts/MainLayout';
 import SEO from '../components/seo';
 import LandingPage from '../components/landingPage/LandingPage';
 import Header from '../components/header/Header';
-
+import CV from '../components/cv/CV';
+import Footer from '../components/footer/Footer';
 
 
 import './index.css';
@@ -18,6 +20,10 @@ const IndexPage = ({data}) => (
       <SEO title="Home" />
       <LandingPage />
     </LandingPageLayout>
+    <MainLayout>
+      <CV></CV>
+    </MainLayout>
+    <Footer />
   </div>
 );
 

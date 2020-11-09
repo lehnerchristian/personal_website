@@ -7,7 +7,6 @@
 
 import React from 'react';
 import PropTypes from 'prop-types';
-import Footer from '../../footer/Footer';
 
 import style from './mainLayout.module.css';
 
@@ -17,9 +16,8 @@ const MainLayout = ({ children }) => {
     <>
       <div className={style.siteWrapper}>
         <div className={style.mainLayout}>
-          <main>{children}</main>
+          <main className={style.mainMainLayout}>{children}</main>
         </div>
-        <Footer />
       </div>
     </>
   );
