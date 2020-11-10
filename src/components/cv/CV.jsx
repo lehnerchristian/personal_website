@@ -98,11 +98,12 @@ export default function CV(props) {
         <ul className={style.skills}>
           <li>TypeScript</li>
           <li>React</li>
-          <li>CSS</li>
-          <li>Node.js</li>
-          <li>SQL</li>
-          <li>Python</li>
+          <li>(S)CSS</li>
           <li>D3.js</li>
+          <li>Node.js</li>
+          <li>Ruby on Rails</li>
+          <li>Python</li>
+          <li>SQL</li>
           <li>Git</li>
           <li>Docker</li>
           <li>MongoDB</li>

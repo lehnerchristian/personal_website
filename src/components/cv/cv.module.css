@@ -23,5 +23,12 @@
   border: 1px solid var(--primary-yellow-1);
   color: var(--primary-yellow-1);
   padding: 0.5rem 0.75rem;
+  margin: 0 5px 10px;
   border-radius: 4px;
+}
+
+@media screen and (min-width: 768px) {
+  .skills {
+    flex-direction: column;
+  }
 }
