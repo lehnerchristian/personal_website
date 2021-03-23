@@ -48,18 +48,6 @@ export default function CV(props) {
             <li>Frontend: HTML, CSS, JavaScript</li>
           </ul>
         </CVItem>
-        <CVItem>
-          <h2>Pixelart GmbH (2012 - 2012)</h2>
-          <h3>Web Development Intern</h3>
-          <p>
-            At Pixelart I worked on various Typo3 based customer websites.
-          </p>
-          <h4>Tech Stack:</h4>
-          <ul>
-            <li>Backend: Typo3 (PHP)</li>
-            <li>Frontend: HTML, CSS, JavaScript, jQuery</li>
-          </ul>
-        </CVItem>
       </div>
       <div>
         <h1>Education</h1>
@@ -67,8 +55,8 @@ export default function CV(props) {
           <h2>University of Applied Science Salzburg (2014 - 2016)</h2>
           <h3>MSc.</h3>
           <p>
-            During the Master programme in MultimediaTechnology at University of Applied Science Salzburg (FH Salzburg) we I had course about intelligent systems (recommender systems, machine learning), web development, visual analytics, algorithms, etc.
-            In a small team we had to work on a project on the course over a year in which we created the application "Vidatio", which was able to suggest visualizations based on the dataset the user uploaded.
+            During the Master program in MultimediaTechnology at University of Applied Science Salzburg (FH Salzburg) I had a courses about intelligent systems (recommender systems, machine learning), web development, visual analytics, algorithms, etc.
+            Despite the courses we In a small team we had to work on a project on the course over a year in which we created the application "Vidatio", which was able to suggest visualizations based on the dataset the user uploaded.
             I wrote my master thesis about whether it is possible to measure the stress level of persons based on smartphone data.
           </p>
           <h4>Tech Stack:</h4>
