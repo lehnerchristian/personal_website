@@ -9,11 +9,22 @@ export default function CV(props) {
       <div>
         <h1>Work Experience</h1>
         <CVItem>
-          <h2>datavisyn GmbH (2017 - present)</h2>
+          <h2>Dynatrace Austria GmbH (2021 - present)</h2>
           <h3>Software Engineer</h3>
           <p>
-            At datavisyn I work as a full-stack software engineer creating web applications for R&D departments of big pharmaceutical companies, such as Bayer and Boehringer Ingelheim.
-            We work closely with the end-users of our applications, mostly with bioinformaticians, biologists and chemists, to create a tool that suits their needs best to meet their business goals.
+            At Dynatrace I work in the dashboarding team to create an amazing dashboarding experience for our customers. To be continued :-)
+          </p>
+          <h4>Tech Stack:</h4>
+          <ul>
+            <li>Frontend: TypeScript, React, Jest, React Testing Library</li>
+          </ul>
+        </CVItem>
+        <CVItem>
+          <h2>datavisyn GmbH (2017 - 2021)</h2>
+          <h3>Software Engineer</h3>
+          <p>
+            At datavisyn I worked as a full-stack software engineer creating web applications for R&D departments of big pharmaceutical companies, such as Bayer and Boehringer Ingelheim.
+            We worked closely with the end-users of our applications, mostly with bioinformaticians, biologists and chemists, to create a tool that suits their needs best to meet their business goals.
             Being the very first employee of this company I have been involved in most projects from the requirements engineering workshops at the beginning, to prototyping and building the applications.
           </p>
           <h4>Tech Stack:</h4>
