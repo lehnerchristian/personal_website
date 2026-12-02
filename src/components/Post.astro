@@ -1,0 +1,23 @@
+---
+interface Props {
+  title: string;
+  date: string;
+  tags: string[];
+  content?: string;
+}
+
+const { title, date, tags, content } = Astro.props;
+---
+
+<div class="post">
+  <h1>
+    <slot name="title">{title}</slot>
+    <div class="post-meta-data">
+      <time class="publish-date" datetime={date}>{date}</time>
+      <ul class="tags">
+        {tags.map((tag) => <li class="tag">{tag}</li>)}
+      </ul>
+    </div>
+  </h1>
+  {content ? <article set:html={content} /> : <article><slot name="content" /></article>}
+</div>

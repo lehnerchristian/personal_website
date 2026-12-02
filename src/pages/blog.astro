@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Header from '../components/Header.astro';
+import Post from '../components/Post.astro';
+
+const allPosts = (await getCollection('posts', ({ data }) => data.isPublished)).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
+);
+
+function excerpt(body: string): string {
+  return body
+    .replace(/```[\s\S]*?```/g, '')
+    .replace(/[#*_>`]/g, '')
+    .trim()
+    .slice(0, 200)
+    .trim();
+}
+---
+
+<BaseLayout title="Blog">
+  <Header />
+  <div class="site-wrapper">
+    <div class="main-layout">
+      <main class="main-main-layout">
+        {allPosts.map((post) => (
+          <article class="post-wrapper">
+            <Post
+              title={post.data.title}
+              date={post.data.date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: '2-digit' })}
+              tags={post.data.tags}
+            >
+              <a class="post-header-link" href={post.data.path} slot="title">
+                {post.data.title}
+              </a>
+              <Fragment slot="content">{excerpt(post.body)}</Fragment>
+            </Post>
+            <a class="post-header-link" href={post.data.path}>Read on...</a>
+            <hr />
+          </article>
+        ))}
+        <a href="/">Go back to the homepage</a>
+      </main>
+    </div>
+  </div>
+</BaseLayout>

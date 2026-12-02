@@ -1,0 +1,22 @@
+---
+interface Props {
+  heading: string;
+  subheading: string;
+}
+
+const { heading, subheading } = Astro.props;
+---
+
+<div class="cv-item">
+  <div class="timeline">
+    <div class="track"></div>
+    <div class="mark-wrapper">
+      <div class="mark"></div>
+    </div>
+  </div>
+  <article class="content">
+    <h2>{heading}</h2>
+    <h3>{subheading}</h3>
+    <slot />
+  </article>
+</div>
